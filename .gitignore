@@ -1,0 +1,4 @@
+# ไฟล์ที่ไม่ต้องการให้อัพขึ้น Git
+node_modules
+.env
+.DS_Storegit add .git add .
